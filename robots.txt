@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaydiemscriptlab.com/sitemap.xml
